@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>VM Esquadrias & Vidraçaria | Porto Alegre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--ink:#15110c;--ink2:#221b12;--gold:#d3a64a;--gold2:#a8801f;--bone:#f3efe6;--tx:#1d1710}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Manrope',sans-serif;color:var(--tx);background:var(--bone);line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.n,.nota b{font-family:'Marcellus',serif;font-weight:400;line-height:1.05}
+.w{padding:0 20px;max-width:1160px;margin:0 auto}
+.bt,.bt2{display:inline-block;background:var(--gold);color:#15110c;font-weight:800;padding:15px 22px;text-decoration:none;border:2px solid var(--gold)}
+.bt2{background:transparent;color:#fff;border-color:#fff}
+.dk{background:var(--ink);color:#fff}
+.top{display:grid;grid-template-columns:minmax(0,1fr)}
+.top .pic0{aspect-ratio:4/5;overflow:hidden;border-bottom:6px solid var(--gold)}.top .pic0 img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px 20px 46px}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:14px}
+h1{font-size:clamp(2.3rem,10vw,4.3rem);letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--gold)}
+.top p.l{margin:18px 0 26px;font-size:1.06rem;color:#d9d1c1;max-width:34em}
+.cta{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.nota{background:var(--gold);color:#15110c;padding:16px 20px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;justify-content:center}
+.nota b{font-size:2rem}
+section{padding:64px 0}
+h2{font-size:clamp(2rem,8vw,3.2rem);margin-bottom:14px}
+.sub{max-width:38em;color:#5a4e3c;margin-bottom:30px}
+.dk .sub{color:#cfc5b2}
+.sv{background:#fff;margin-bottom:22px;border-top:5px solid var(--gold);display:grid;grid-template-columns:minmax(0,1fr)}
+.pic{overflow:hidden}
+.sv .pic{aspect-ratio:4/3}.sv .pic img{width:100%;height:100%;object-fit:cover}
+.sv .tx{padding:22px 22px 26px}
+.sv h3{font-size:1.8rem;margin:6px 0 8px}
+.sv p{margin-bottom:18px;color:#4a3f2e}
+.n{color:var(--gold2);font-size:1rem;letter-spacing:.12em}
+.sv .bt{background:var(--ink);color:#fff;border-color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal figure{aspect-ratio:3/4;overflow:hidden;background:#221b12}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.pas{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.pas div{border-left:4px solid var(--gold);padding:6px 0 6px 20px}
+.pas b{font-family:'Marcellus',serif;font-weight:400;font-size:1.6rem;display:block;margin-bottom:4px;color:var(--gold)}
+.pas span{color:#d9d1c1}
+blockquote{background:#fff;color:var(--tx);padding:26px 24px;margin-bottom:16px;border-left:5px solid var(--gold)}
+blockquote .st{color:var(--gold2);letter-spacing:.14em;margin-bottom:10px}
+blockquote p{font-size:1.02rem;margin-bottom:12px}
+cite{font-style:normal;font-weight:700;color:#5a4e3c;font-size:.9rem}
+form[data-pedido]{background:var(--ink2);padding:28px 22px;color:#fff}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+legend{font-family:'Marcellus',serif;font-size:1.6rem;margin-bottom:12px}
+form label{display:block}
+fieldset label{border:2px solid #5a4a2e;padding:13px 14px;cursor:pointer;color:#fff}
+fieldset label:has(input[type=checkbox]:checked){background:var(--gold);border-color:var(--gold);color:#15110c;font-weight:800}
+label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form input[type=text]{width:100%;padding:13px;margin:8px 0 16px;border:2px solid #5a4a2e;background:#15110c;color:#fff;font:inherit}
+[data-msg]{background:#15110c;padding:14px;margin-bottom:18px;color:#e2dac9;font-size:.95rem}
+details{background:#fff;color:var(--tx);border-top:3px solid var(--gold);padding:18px 20px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer;font-size:1.05rem}
+details p{margin-top:10px;color:#4a3f2e}
+.hr{display:grid;gap:8px;max-width:420px;margin-top:10px}
+.hr div{display:flex;justify-content:space-between;border-bottom:1px solid #4a3d26;padding:8px 0}
+.end{margin-top:22px;color:#e2dac9}
+footer{background:#0b0906;color:#b9ad96;padding:34px 20px 120px;font-size:.9rem}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}.fix a{display:block;box-shadow:0 8px 24px #0006}
+@media(min-width:900px){
+.top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:100vh;max-height:900px}
+.top .tx{order:1;padding:80px 6vw 60px;align-self:center}.top .pic0{order:2;aspect-ratio:auto;border-bottom:0;border-left:6px solid var(--gold)}
+.cta{flex-direction:row}
+.sv{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.sv .pic{aspect-ratio:auto;min-height:360px}.sv .tx{align-self:center;padding:34px}
+.sv:nth-child(even) .pic{order:2}
+.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal figure:first-child{grid-column:auto;aspect-ratio:3/4}
+.pas{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}blockquote{margin:0}
+.fix{display:none}}
+</style></head><body>
+<header class="dk top"><div class="pic0"><img src="img/hero.jpg" alt="Fechamento de vidro instalado pela VM Esquadrias & Vidraçaria" fetchpriority="high"></div>
+<div class="tx"><p class="eyebrow" data-abre="0">Vidraçaria e esquadrias em Porto Alegre</p><h1 data-abre="1">Vidro e alumínio <em>com acabamento premium.</em></h1>
+<p class="l" data-abre="2">Box, espelhos, esquadrias de alumínio, fechamentos em vidro e conserto de vidros. Atendemos em Porto Alegre, no bairro Mário Quintana. Peça seu orçamento pelo WhatsApp.</p>
+<div class="cta" data-abre="3"><a data-btn class="bt" href="https://wa.me/5551993387505?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a><a data-btn class="bt2" href="#servicos">Ver serviços</a></div></div></header>
+<div class="nota"><b>5,0 ★</b><span>nota no Google · 44 avaliações de clientes</span></div>
+<section id="servicos"><div class="w"><h2 data-entra="sobe">O que a gente faz</h2><p class="sub">Cada foto abaixo é um trabalho da VM. Escolha o seu serviço e peça o orçamento direto no WhatsApp.</p><article class="sv" data-entra="foto"><div class="pic"><img src="img/s1.jpg" alt="Box de vidro instalado em banheiro de porcelanato, com a marca VM no vidro." loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Box de banheiro</h3><p>Vidro do box com acabamento limpo, feito para o banheiro da casa.</p><a data-btn class="bt" href="https://wa.me/5551993387505?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20box%20de%20banheiro." target="_blank" rel="noopener">Orçar box de banheiro</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s2.jpg" alt="Espelho com contorno de luz e bancada de pedra, instalado como parte do projeto do banheiro." loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Espelhos sob medida</h3><p>Espelho cortado na medida da parede, inclusive com formato e luz.</p><a data-btn class="bt" href="https://wa.me/5551993387505?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20espelho." target="_blank" rel="noopener">Orçar espelhos sob medida</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s3.jpg" alt="Esquadria com vidro e moldura dourada." loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Esquadrias de alumínio</h3><p>Esquadrias de alumínio com vidro, a especialidade da casa junto com a vidraçaria.</p><a data-btn class="bt" href="https://wa.me/5551993387505?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20esquadria%20de%20alum%C3%ADnio." target="_blank" rel="noopener">Orçar esquadrias de alumínio</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s4.jpg" alt="Fechamento de vidro de área de lazer com piscina." loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Fechamentos em vidro</h3><p>Fechamento de vidro para varanda, sacada ou área externa.</p><a data-btn class="bt" href="https://wa.me/5551993387505?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20fechamento%20em%20vidro." target="_blank" rel="noopener">Orçar fechamentos em vidro</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s5.jpg" alt="Janelas e divisória com esquadria em cozinha ampla." loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Janelas e divisórias</h3><p>Janelas e divisórias com esquadria, para fechar ambientes sem perder a luz.</p><a data-btn class="bt" href="https://wa.me/5551993387505?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20janela%20ou%20divis%C3%B3ria." target="_blank" rel="noopener">Orçar janelas e divisórias</a></div></article></div></section>
+<section class="dk"><div class="w"><h2 data-entra="sobe">Trabalhos feitos</h2><p class="sub">Alguns trabalhos da VM Esquadrias & Vidraçaria, em recortes de perto.</p><div class="gal"><figure><img src="img/g1.jpg" alt="Trabalho da VM Esquadrias & Vidraçaria" loading="lazy"></figure><figure><img src="img/g2.jpg" alt="Trabalho da VM Esquadrias & Vidraçaria" loading="lazy"></figure><figure><img src="img/g3.jpg" alt="Trabalho da VM Esquadrias & Vidraçaria" loading="lazy"></figure><figure><img src="img/g4.jpg" alt="Trabalho da VM Esquadrias & Vidraçaria" loading="lazy"></figure><figure><img src="img/g5.jpg" alt="Trabalho da VM Esquadrias & Vidraçaria" loading="lazy"></figure><figure><img src="img/g6.jpg" alt="Trabalho da VM Esquadrias & Vidraçaria" loading="lazy"></figure></div></div></section>
+<section><div class="w"><h2 data-entra="sobe">Como funciona</h2><p class="sub">Sem complicação: você conversa direto com a VM.</p><div class="pas" style="--c:#15110c"><div><b style="color:var(--gold2)">1. Mande a mensagem</b><span style="color:#4a3f2e">Chame no WhatsApp e conte o que precisa. Foto do local ajuda.</span></div><div><b style="color:var(--gold2)">2. Receba o orçamento</b><span style="color:#4a3f2e">A VM avalia o seu pedido e passa o orçamento.</span></div><div><b style="color:var(--gold2)">3. Serviço feito</b><span style="color:#4a3f2e">Combinado o orçamento, é só agendar o serviço.</span></div></div></div></section>
+<section class="dk"><div class="w"><h2 data-entra="sobe">Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google, do jeito que foram escritas.</p><div class="rv"><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>Empresa comprometida com o resultado esperado pelos seus clientes. Sou arquiteto e nosso escritório sempre recorre à VM quando precisamos de soluções em esquadrias de alumínio e vidraçaria. Serviço de qualidade e com preço competitivo. Recomendo fortemente!</p><cite>Carlos C. · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>Eu estou muito satisfeito com o serviço prestado.<br>A comunicação durante o processo foi clara e eficaz, e o atendimento ao cliente foi muito bom. demonstrou conhecimento e habilidade para resolver os problemas e atender às minhas necessidades.<br><br>Em geral, estou muito satisfeito com o serviço prestado e recomendo a para qualquer pessoa que precise dos serviços.</p><cite>Juliete S. · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>Competência e confiança absoluta no serviço dessa empresa! Já solicitei vários tipos de serviço (fechamento de sacada, boxes, cobertura em vidro) e todos impecáveis… e para quem eu indiquei, também, ficaram super satisfeitos! 🔝</p><cite>Naiana B. · no Google</cite></blockquote></div></div></section>
+<section><div class="w"><h2 data-entra="sobe">Monte o pedido de orçamento</h2><p class="sub">Marque o que você precisa e a mensagem se escreve sozinha.</p>
+<form data-pedido="5551993387505" data-oi="Oi, VM! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?">
+<fieldset><legend>O que você precisa?</legend><label><input type="checkbox" value="box de banheiro" checked>Box de banheiro</label><label><input type="checkbox" value="espelho">Espelho</label><label><input type="checkbox" value="esquadria de alumínio">Esquadria de alumínio</label><label><input type="checkbox" value="fechamento em vidro">Fechamento em vidro</label><label><input type="checkbox" value="janela ou divisória">Janela ou divisória</label><label><input type="checkbox" value="conserto de vidro">Conserto de vidro</label></fieldset>
+<label for="det">Bairro e o que precisa (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Bairro, medida aproximada, o que precisa">
+<p data-msg aria-live="polite">Oi, VM! Vim pelo site e quero pedir um orçamento. Pode me passar um orçamento?</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5551993387505" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="dk"><div class="w"><h2 data-entra="sobe">Dúvidas</h2>
+<details><summary>Onde vocês atendem?</summary><p>A VM fica na Rua Dezenove de Fevereiro, 749, bairro Mário Quintana, em Porto Alegre. Para saber se atende o seu endereço, pergunte no WhatsApp.</p></details>
+<details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp: conte o que precisa e, se puder, mande uma foto do local. Também dá para usar o formulário desta página.</p></details>
+<details><summary>Quais serviços vocês fazem?</summary><p>Box de banheiro, espelhos, esquadrias de alumínio, fechamentos em vidro, janelas e divisórias e conserto de vidros.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>De segunda a sábado, das 7h30 às 18h30. Domingo fechado.</p></details>
+<details><summary>Quanto custa?</summary><p>O valor depende do serviço e da medida. Pergunte no WhatsApp.</p></details></div></section>
+<section><div class="w"><h2 data-entra="sobe">Horário e endereço</h2><div class="dk" style="padding:26px 22px"><div class="hr"><div><span>Segunda a sexta</span><b>7h30 às 18h30</b></div><div><span>Sábado</span><b>7h30 às 18h30</b></div><div><span>Domingo</span><b>Fechado</b></div></div><p class="end">R. Dezenove de Fevereiro, 749<br>Mário Quintana, Porto Alegre - RS, 91270-450<br>WhatsApp (51) 99338-7505</p><p style="margin-top:20px"><a data-btn class="bt" href="https://wa.me/5551993387505?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></p></div></div></section>
+<footer>VM Esquadrias & Vidraçaria Premium · Porto Alegre, RS</footer>
+<div class="fix" id="fix"><a data-btn class="bt" href="https://wa.me/5551993387505?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fix');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
